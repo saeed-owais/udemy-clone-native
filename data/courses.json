@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript for Beginners",
+    "instructor": "John Doe",
+    "rating": 4.5,
+    "price": 19.99,
+    "image": "assets/images/js-course.jpg"
+  },
+  {
+    "id": 2,
+    "title": "HTML & CSS Bootcamp",
+    "instructor": "Jane Smith",
+    "rating": 4.7,
+    "price": 14.99,
+    "image": "assets/images/html-css.jpg"
+  }
+]

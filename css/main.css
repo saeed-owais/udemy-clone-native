@@ -1,0 +1,16 @@
+:root {
+  --bg-color: #fff;
+  --text-color: #1c1d1f;
+  --primary: #a435f0;
+  --secondary: #f44336;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.dark-mode {
+  --bg-color: #1c1d1f;
+  --text-color: #fff;
+}
