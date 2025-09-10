@@ -1,15 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="../css/bootstrap.min.css">
-    <link rel="stylesheet" href="../css/main.css">
-</head>
-<body>
-    
-    <script src="../js/bootstrap.bundle.min.js"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Courses - Leam Anything, On Your Schedule I Udemy</title>
+    <link
+      rel="shortcut icon"
+      href="../assets/icons/logo-udemy.svg"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-sm shadow-sm py-0 ps-4">
+      <a class="navbar-brand fw-bold w-25 fs-4" href="#">
+        <img src="../assets/icons/logo-udemy.svg" class="img-fluid" alt="" />
+      </a>
+      <button
+        class="navbar-toggler d-lg-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#collapsibleNavId"
+        aria-controls="collapsibleNavId"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      ></button>
+      <div class="collapse navbar-collapse" id="collapsibleNavId">
+        <ul class="navbar-nav align-items-stretch flex-grow-1">
+          <!-- Explore Dropdown -->
+          <li class="nav-item nav-explore dropdown">
+            <a class="nav-link" id="mainExportMenu" href="#" role="button"
+              >Explore</a
+            >
+
+            <!-- Main Dropdown Menu -->
+            <div class="dropdown-menu" style="width: 300px">
+              <h6>Explore by Goal</h6>
+
+              <!-- Flyout Container -->
+              <div class="flyout">
+                <a class="dropdown-item" href="#">Learn AI</a>
+                <!-- Flyout Menu (Submenu) -->
+                <div class="dropdown-menu flyout-menu">
+                  <h6>AI Topics</h6>
+                  <a class="" href="#">AI Fundamentals</a>
+                  <a class="" href="#">AI For Professionals</a>
+                  <a class="" href="#">AI For Developers</a>
+                  <a class="" href="#">AI For Creatives</a>
+                </div>
+              </div>
+
+              <!-- Flyout Container -->
+              <div class="flyout">
+                <a class="dropdown-item" href="#">Launch a new career</a>
+                <!-- Flyout Menu (Submenu) -->
+                <div class="dropdown-menu flyout-menu">
+                  <h6>In-demand Careers</h6>
+                  <a href=""> Cloud Engineer </a>
+                  <a href=""> Data Scientist </a>
+                  <a href=""> Digital Marketer </a>
+                  <a href=""> Full Stack Web Developer </a>
+                  <a href=""> Game Developer </a>
+                  <a href="">
+                    Project Manager Machine Learning Engineer Cybersecurity
+                    Analyst
+                  </a>
+                  <a href="">
+                    Data Engineer A1 Engineer Software Engineer Financial
+                    Analyst UX
+                  </a>
+                  <a href=""> Designer All Career Accelerators </a>
+                </div>
+              </div>
+
+              <div class="flyout">
+                <a class="dropdown-item" href="#"
+                  >Prepare for a certification</a
+                >
+
+                <div class="dropdown-menu flyout-menu">
+                  <!-- Popular Issuers -->
+                  <h6 class="pt-2 px-3">Popular Issuers</h6>
+                  <div class="list-group list-group-flush">
+                    <a href="#" class=""
+                      >Amazon Web Services (AWS)</a
+                    >
+                    <a href="#" class=""
+                      >Microsoft Certifications</a
+                    >
+                    <a href="#" class=""
+                      >Cisco Certifications</a
+                    >
+                    <a href="#" class=""
+                      >CompTIA Certifications</a
+                    >
+                    <a href="#" class=""
+                      >Project Management Institute (PMI) Certifications</a
+                    >
+                    <a href="#" class=""
+                      >Google Cloud Certifications</a
+                    >
+                    <a href="#" class=""
+                      >Six Sigma Certifications</a
+                    >
+                    <a href="#" class=""
+                      >Oracle Certifications</a
+                    >
+                  </div>
+
+                  <!-- Popular Subjects -->
+                  <h6 class="pt-3 px-3">Popular Subjects</h6>
+                  <div class="list-group list-group-flush">
+                    <a href="#" class=""
+                      >Cloud Certification</a
+                    >
+                    <a href="#" class=""
+                      >Networking Certification</a
+                    >
+                    <a href="#" class=""
+                      >Cybersecurity Certification</a
+                    >
+                    <a href="#" class=""
+                      >Project Management Certification</a
+                    >
+                    <a href="#" class=""
+                      >DevOps Certification</a
+                    >
+                    <a href="#" class=""
+                      >Coding Certification</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <a class="dropdown-item" href="#">Practice with Role Play</a>
+              <hr class="my-2" />
+              <a class="dropdown-item" href="#">Development</a>
+              <a class="dropdown-item" href="#">Business</a>
+              <a class="dropdown-item" href="#">Finance & Accounting</a>
+              <a class="dropdown-item" href="#">IT & Software</a>
+              <a class="dropdown-item" href="#">Office Productivity</a>
+              <a class="dropdown-item" href="#">Personal Development</a>
+              <a class="dropdown-item" href="#">Design</a>
+              <a class="dropdown-item" href="#">Lifestyle</a>
+              <a class="dropdown-item" href="#">Photography & Video</a>
+              <a class="dropdown-item" href="#">Health & Fitness</a>
+              <a class="dropdown-item" href="#">Music</a>
+              <a class="dropdown-item" href="#">Teaching & Academics</a>
+            </div>
+          </li>
+
+          <!-- Search Form-->
+          <li class="nav-item search-container mx-2">
+            <form class="d-flex p-2 border rounded-5">
+              <svg
+                style="width: 20px"
+                class="search-icon pe-1"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+                />
+              </svg>
+              <input
+                class="px-2 border-0 w-100"
+                type="text"
+                placeholder="Search for anything"
+              />
+            </form>
+          </li>
+          <!-- Plans & Pricing -->
+          <li class="nav-item d-none d-xl-block">
+            <a class="nav-link" href="#">Plans & Pricing </a>
+          </li>
+          <!-- Udemy Business -->
+          <li class="nav-item d-none d-lg-block dropdown">
+            <a
+              class="nav-link"
+              href="#"
+              id="dropdownId"
+              data-bs-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+              >Udemy Business
+            </a>
+            <div
+              class="dropdown-menu end-0 fw-bold shadow-sm p-3"
+              style="width: 300px !important"
+              aria-labelledby="dropdownId"
+            >
+              <div class="text-center">
+                <p class="">
+                  Get your team access to over 30,000 top Udemy courses,
+                  anytime, anywhere.
+                </p>
+                <button class="btn btn-primary w-100 text-light">
+                  Try Udemy Business
+                </button>
+              </div>
+            </div>
+          </li>
+          <!-- Teach on Udemy -->
+          <li class="nav-item d-none d-xl-block dropdown">
+            <a
+              class="nav-link"
+              href="#"
+              id="dropdownId"
+              data-bs-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+              >Teach on Udemy
+            </a>
+            <div
+              class="dropdown-menu end-0 fw-bold shadow-sm p-3"
+              style="width: 300px !important"
+              aria-labelledby="dropdownId"
+            >
+              <div class="text-center">
+                <p class="">
+                  Turn what you know into an opportunity and reach millions
+                  around the world.
+                </p>
+                <button class="btn btn-primary w-100 text-light">
+                  Learn more
+                </button>
+              </div>
+            </div>
+          </li>
+          <!-- Cart Icon -->
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link text-center"
+              href="#"
+              id="dropdownId"
+              data-bs-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path
+                  d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                ></path>
+              </svg>
+            </a>
+
+            <div
+              class="dropdown-menu end-0 text-center fw-bold shadow-sm p-3"
+              style="width: 300px !important"
+              aria-labelledby="dropdownId"
+            >
+              <p>Your cart is empty.</p>
+              <a class="text-decoration-none text-primary">Keep shopping</a>
+            </div>
+          </li>
+          <!-- login -->
+          <li class="nav-item mx-2">
+            <a class="nav-link nav-auth--login px-3" href="#">Log in</a>
+          </li>
+          <!-- SignUp -->
+          <li class="nav-item">
+            <a class="nav-link nav-auth--signup px-3" href="#">Sign up</a>
+          </li>
+          <!-- Lang -->
+          <li class="nav-item me-4 ms-2">
+            <a class="nav-link nav-auth--lang" href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 18 15.3 15.3 0 0 1-8 0 15.3 15.3 0 0 1 4-18z"
+                ></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
     <script src="../js/main.js"></script>
-</body>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>

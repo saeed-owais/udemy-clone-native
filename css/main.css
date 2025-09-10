@@ -2,9 +2,17 @@
   --bg-color: #fff;
   --text-color: #1c1d1f;
   --primary: #a435f0;
-  --secondary: #f44336;
+  --bg-primary: #6d28d2;
+  --surface: #f0ecf9;
+  --secondary: #6c757d;
 }
-
+.text-primary {
+  color: var(--primary) !important;
+}
+.bg-primary,
+.btn-primary {
+  background-color: var(--bg-primary) !important;
+}
 body {
   background: var(--bg-color);
   color: var(--text-color);
@@ -14,3 +22,142 @@ body {
   --bg-color: #1c1d1f;
   --text-color: #fff;
 }
+
+/* Navbar */
+
+/* logo */
+.navbar-brand {
+  max-width: 91px;
+}
+
+.navbar ul {
+  padding: 0;
+}
+.navbar li {
+  padding: 14px 0;
+}
+/* nav-link */
+.navbar .nav-link {
+  font-size: 14px;
+  padding: 8px 12px !important;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.navbar .nav-link:hover {
+  color: var(--primary);
+  background-color: var(--surface);
+  border-radius: 5px;
+}
+.nav-item:hover > .dropdown-menu {
+  display: block;
+}
+.navbar .nav-link:hover + .dropdown-menu {
+  display: block;
+}
+
+.navbar .dropdown-menu:not(.nav-explore .dropdown-menu) {
+  top: 69px;
+}
+
+/* .nav-explore */
+.nav-explore {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+.nav-explore > .dropdown-menu {
+  top: 69px;
+}
+
+.nav-explore:hover #mainExportMenu + .dropdown-menu {
+  display: block;
+}
+.flyout-menu {
+  display: none;
+  left: 100%;
+  bottom: 0;
+  top: 0px !important; /* محاذاة دقيقة مع العنصر الأصلي */
+  width: 300px;
+  height: 100%;
+}
+
+/* 3. إظهار القائمة الفرعية عند المرور فوق الحاوية */
+.flyout:hover > .flyout-menu {
+  display: block;
+}
+.flyout-menu a {
+  display: block;
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+/* --- Dropdown Item and Header Styling --- */
+.dropdown-menu h6 {
+  color: var(--secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 20px;
+}
+.navbar .nav-explore a:not(.nav-explore > a) {
+  position: relative;
+  padding: 8px 20px;
+  font-size: 14px;
+  transition: 0.3s background-color, 0.3s color;
+}
+.navbar .nav-explore a:not(.nav-explore > a):hover {
+  background-color: var(--surface);
+  color: var(--primary);
+}
+.navbar .nav-explore a:not(.nav-explore > a)::after {
+  content: "›";
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6c757d;
+  float: right;
+  line-height: 1;
+}
+
+/* Search Form */
+.navbar .search-container {
+  flex: 1 1 !important;
+  width: 310px;
+}
+.search-container input {
+  outline: none;
+}
+
+.search-container form:has(input:focus) {
+  background-color: #ffffff;
+  border: 2px solid var(--primary) !important;
+}
+
+/* login, signup ,lang */
+.nav-auth--login,
+.nav-auth--signup,
+.nav-auth--lang {
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+}
+.nav-auth--login {
+  color: var(--primary);
+  font-weight: bold;
+}
+.nav-auth--signup {
+  color: #fff;
+  border: 1px solid var(--bg-primary);
+  background-color: var(--bg-primary);
+}
+.nav-auth--signup:hover {
+  color: #fff !important;
+  border: 1px solid var(--primary);
+
+  background-color: var(--primary) !important;
+}
+
+@media (max-width: 800px) {
+  .navbar-nav {
+    display: none;
+  }
+}
+/* End Navbar */
