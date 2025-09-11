@@ -9,298 +9,1009 @@
       href="../assets/icons/logo-udemy.svg"
       type="image/x-icon"
     />
+    <!-- bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
     <link rel="stylesheet" href="../css/main.css" />
   </head>
   <body>
     <nav class="navbar navbar-expand-sm shadow-sm py-0 ps-4">
-      <a class="navbar-brand fw-bold w-25 fs-4" href="#">
-        <img src="../assets/icons/logo-udemy.svg" class="img-fluid" alt="" />
-      </a>
-      <button
-        class="navbar-toggler d-lg-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapsibleNavId"
-        aria-controls="collapsibleNavId"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      ></button>
-      <div class="collapse navbar-collapse" id="collapsibleNavId">
-        <ul class="navbar-nav align-items-stretch flex-grow-1">
-          <!-- Explore Dropdown -->
-          <li class="nav-item nav-explore dropdown">
-            <a class="nav-link" id="mainExportMenu" href="#" role="button"
-              >Explore</a
-            >
+      <div class="container-fluid d-flex justify-content-end">
+        <a class="navbar-brand fw-bold fs-4 me-3" href="#">
+          <img
+            src="https://www.udemy.com/staticx/udemy/images/v7/logo-udemy.svg"
+            style="height: 34px"
+            alt="Udemy Logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavId"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavId">
+          <ul class="navbar-nav align-items-stretch flex-grow-1">
+            <!-- Explore Dropdown -->
+            <li class="nav-item nav-explore dropdown">
+              <a class="nav-link" id="mainExportMenu" href="#" role="button"
+                >Explore</a
+              >
 
-            <!-- Main Dropdown Menu -->
-            <div class="dropdown-menu" style="width: 300px">
-              <h6>Explore by Goal</h6>
+              <!-- Main Dropdown Menu -->
+              <div class="dropdown-menu" style="width: 300px">
+                <h6>Explore by Goal</h6>
 
-              <!-- Flyout Container -->
-              <div class="flyout">
-                <a class="dropdown-item" href="#">Learn AI</a>
-                <!-- Flyout Menu (Submenu) -->
-                <div class="dropdown-menu flyout-menu">
-                  <h6>AI Topics</h6>
-                  <a class="" href="#">AI Fundamentals</a>
-                  <a class="" href="#">AI For Professionals</a>
-                  <a class="" href="#">AI For Developers</a>
-                  <a class="" href="#">AI For Creatives</a>
+                <!-- Flyout Container -->
+                <div class="flyout">
+                  <a class="dropdown-item" href="#">Learn AI</a>
+                  <!-- Flyout Menu (Submenu) -->
+                  <div class="dropdown-menu flyout-menu">
+                    <h6>AI Topics</h6>
+                    <a class="" href="#">AI Fundamentals</a>
+                    <a class="" href="#">AI For Professionals</a>
+                    <a class="" href="#">AI For Developers</a>
+                    <a class="" href="#">AI For Creatives</a>
+                  </div>
                 </div>
-              </div>
 
-              <!-- Flyout Container -->
-              <div class="flyout">
-                <a class="dropdown-item" href="#">Launch a new career</a>
-                <!-- Flyout Menu (Submenu) -->
-                <div class="dropdown-menu flyout-menu">
-                  <h6>In-demand Careers</h6>
-                  <a href=""> Cloud Engineer </a>
-                  <a href=""> Data Scientist </a>
-                  <a href=""> Digital Marketer </a>
-                  <a href=""> Full Stack Web Developer </a>
-                  <a href=""> Game Developer </a>
-                  <a href="">
-                    Project Manager Machine Learning Engineer Cybersecurity
-                    Analyst
-                  </a>
-                  <a href="">
-                    Data Engineer A1 Engineer Software Engineer Financial
-                    Analyst UX
-                  </a>
-                  <a href=""> Designer All Career Accelerators </a>
+                <!-- Flyout Container -->
+                <div class="flyout">
+                  <a class="dropdown-item" href="#">Launch a new career</a>
+                  <!-- Flyout Menu (Submenu) -->
+                  <div class="dropdown-menu flyout-menu">
+                    <h6>In-demand Careers</h6>
+                    <a href=""> Cloud Engineer </a>
+                    <a href=""> Data Scientist </a>
+                    <a href=""> Digital Marketer </a>
+                    <a href=""> Full Stack Web Developer </a>
+                    <a href=""> Game Developer </a>
+                    <a href="">
+                      Project Manager Machine Learning Engineer Cybersecurity
+                      Analyst
+                    </a>
+                    <a href="">
+                      Data Engineer A1 Engineer Software Engineer Financial
+                      Analyst UX
+                    </a>
+                    <a href=""> Designer All Career Accelerators </a>
+                  </div>
                 </div>
-              </div>
 
-              <div class="flyout">
-                <a class="dropdown-item" href="#"
-                  >Prepare for a certification</a
+                <div class="flyout">
+                  <a class="dropdown-item" href="#"
+                    >Prepare for a certification</a
+                  >
+
+                  <div class="dropdown-menu flyout-menu">
+                    <!-- Popular Issuers -->
+                    <h6 class="pt-2 px-3">Popular Issuers</h6>
+                    <div class="list-group list-group-flush">
+                      <a href="#" class="">Amazon Web Services (AWS)</a>
+                      <a href="#" class="">Microsoft Certifications</a>
+                      <a href="#" class="">Cisco Certifications</a>
+                      <a href="#" class="">CompTIA Certifications</a>
+                      <a href="#" class=""
+                        >Project Management Institute (PMI) Certifications</a
+                      >
+                      <a href="#" class="">Google Cloud Certifications</a>
+                      <a href="#" class="">Six Sigma Certifications</a>
+                      <a href="#" class="">Oracle Certifications</a>
+                    </div>
+
+                    <!-- Popular Subjects -->
+                    <h6 class="pt-3 px-3">Popular Subjects</h6>
+                    <div class="list-group list-group-flush">
+                      <a href="#" class="">Cloud Certification</a>
+                      <a href="#" class="">Networking Certification</a>
+                      <a href="#" class="">Cybersecurity Certification</a>
+                      <a href="#" class="">Project Management Certification</a>
+                      <a href="#" class="">DevOps Certification</a>
+                      <a href="#" class="">Coding Certification</a>
+                    </div>
+                  </div>
+                </div>
+                <a class="dropdown-item" href="#">Practice with Role Play</a>
+                <hr class="my-2" />
+                <a class="dropdown-item" href="#">Development</a>
+                <a class="dropdown-item" href="#">Business</a>
+                <a class="dropdown-item" href="#">Finance & Accounting</a>
+                <a class="dropdown-item" href="#">IT & Software</a>
+                <a class="dropdown-item" href="#">Office Productivity</a>
+                <a class="dropdown-item" href="#">Personal Development</a>
+                <a class="dropdown-item" href="#">Design</a>
+                <a class="dropdown-item" href="#">Lifestyle</a>
+                <a class="dropdown-item" href="#">Photography & Video</a>
+                <a class="dropdown-item" href="#">Health & Fitness</a>
+                <a class="dropdown-item" href="#">Music</a>
+                <a class="dropdown-item" href="#">Teaching & Academics</a>
+              </div>
+            </li>
+
+            <!-- Search Form-->
+            <li class="nav-item search-container mx-2">
+              <form class="d-flex p-2 border rounded-5">
+                <svg
+                  style="width: 20px"
+                  class="search-icon pe-1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
                 >
-
-                <div class="dropdown-menu flyout-menu">
-                  <!-- Popular Issuers -->
-                  <h6 class="pt-2 px-3">Popular Issuers</h6>
-                  <div class="list-group list-group-flush">
-                    <a href="#" class=""
-                      >Amazon Web Services (AWS)</a
-                    >
-                    <a href="#" class=""
-                      >Microsoft Certifications</a
-                    >
-                    <a href="#" class=""
-                      >Cisco Certifications</a
-                    >
-                    <a href="#" class=""
-                      >CompTIA Certifications</a
-                    >
-                    <a href="#" class=""
-                      >Project Management Institute (PMI) Certifications</a
-                    >
-                    <a href="#" class=""
-                      >Google Cloud Certifications</a
-                    >
-                    <a href="#" class=""
-                      >Six Sigma Certifications</a
-                    >
-                    <a href="#" class=""
-                      >Oracle Certifications</a
-                    >
-                  </div>
-
-                  <!-- Popular Subjects -->
-                  <h6 class="pt-3 px-3">Popular Subjects</h6>
-                  <div class="list-group list-group-flush">
-                    <a href="#" class=""
-                      >Cloud Certification</a
-                    >
-                    <a href="#" class=""
-                      >Networking Certification</a
-                    >
-                    <a href="#" class=""
-                      >Cybersecurity Certification</a
-                    >
-                    <a href="#" class=""
-                      >Project Management Certification</a
-                    >
-                    <a href="#" class=""
-                      >DevOps Certification</a
-                    >
-                    <a href="#" class=""
-                      >Coding Certification</a
-                    >
-                  </div>
+                  <path
+                    d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+                  />
+                </svg>
+                <input
+                  class="px-2 border-0 w-100"
+                  type="text"
+                  placeholder="Search for anything"
+                />
+              </form>
+            </li>
+            <!-- Plans & Pricing -->
+            <li class="nav-item d-none d-xl-block">
+              <a class="nav-link" href="#">Plans & Pricing </a>
+            </li>
+            <!-- Udemy Business -->
+            <li class="nav-item d-none d-lg-block dropdown">
+              <a
+                class="nav-link"
+                href="#"
+                id="dropdownId"
+                data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Udemy Business
+              </a>
+              <div
+                class="dropdown-menu end-0 fw-bold shadow-sm p-3"
+                style="width: 300px !important"
+                aria-labelledby="dropdownId"
+              >
+                <div class="text-center">
+                  <p class="">
+                    Get your team access to over 30,000 top Udemy courses,
+                    anytime, anywhere.
+                  </p>
+                  <button class="btn btn-primary w-100 text-light">
+                    Try Udemy Business
+                  </button>
                 </div>
               </div>
-              <a class="dropdown-item" href="#">Practice with Role Play</a>
-              <hr class="my-2" />
-              <a class="dropdown-item" href="#">Development</a>
-              <a class="dropdown-item" href="#">Business</a>
-              <a class="dropdown-item" href="#">Finance & Accounting</a>
-              <a class="dropdown-item" href="#">IT & Software</a>
-              <a class="dropdown-item" href="#">Office Productivity</a>
-              <a class="dropdown-item" href="#">Personal Development</a>
-              <a class="dropdown-item" href="#">Design</a>
-              <a class="dropdown-item" href="#">Lifestyle</a>
-              <a class="dropdown-item" href="#">Photography & Video</a>
-              <a class="dropdown-item" href="#">Health & Fitness</a>
-              <a class="dropdown-item" href="#">Music</a>
-              <a class="dropdown-item" href="#">Teaching & Academics</a>
-            </div>
-          </li>
-
-          <!-- Search Form-->
-          <li class="nav-item search-container mx-2">
-            <form class="d-flex p-2 border rounded-5">
-              <svg
-                style="width: 20px"
-                class="search-icon pe-1"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
+            </li>
+            <!-- Teach on Udemy -->
+            <li class="nav-item d-none d-xl-block dropdown">
+              <a
+                class="nav-link"
+                href="#"
+                id="dropdownId"
+                data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Teach on Udemy
+              </a>
+              <div
+                class="dropdown-menu end-0 fw-bold shadow-sm p-3"
+                style="width: 300px !important"
+                aria-labelledby="dropdownId"
               >
-                <path
-                  d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
-                />
-              </svg>
-              <input
-                class="px-2 border-0 w-100"
-                type="text"
-                placeholder="Search for anything"
-              />
-            </form>
-          </li>
-          <!-- Plans & Pricing -->
-          <li class="nav-item d-none d-xl-block">
-            <a class="nav-link" href="#">Plans & Pricing </a>
-          </li>
-          <!-- Udemy Business -->
-          <li class="nav-item d-none d-lg-block dropdown">
-            <a
-              class="nav-link"
-              href="#"
-              id="dropdownId"
-              data-bs-toggle="dropdown"
-              aria-haspopup="true"
-              aria-expanded="false"
-              >Udemy Business
-            </a>
-            <div
-              class="dropdown-menu end-0 fw-bold shadow-sm p-3"
-              style="width: 300px !important"
-              aria-labelledby="dropdownId"
-            >
-              <div class="text-center">
-                <p class="">
-                  Get your team access to over 30,000 top Udemy courses,
-                  anytime, anywhere.
-                </p>
-                <button class="btn btn-primary w-100 text-light">
-                  Try Udemy Business
-                </button>
+                <div class="text-center">
+                  <p class="">
+                    Turn what you know into an opportunity and reach millions
+                    around the world.
+                  </p>
+                  <button class="btn btn-primary w-100 text-light">
+                    Learn more
+                  </button>
+                </div>
               </div>
-            </div>
-          </li>
-          <!-- Teach on Udemy -->
-          <li class="nav-item d-none d-xl-block dropdown">
-            <a
-              class="nav-link"
-              href="#"
-              id="dropdownId"
-              data-bs-toggle="dropdown"
-              aria-haspopup="true"
-              aria-expanded="false"
-              >Teach on Udemy
-            </a>
-            <div
-              class="dropdown-menu end-0 fw-bold shadow-sm p-3"
-              style="width: 300px !important"
-              aria-labelledby="dropdownId"
-            >
-              <div class="text-center">
-                <p class="">
-                  Turn what you know into an opportunity and reach millions
-                  around the world.
-                </p>
-                <button class="btn btn-primary w-100 text-light">
-                  Learn more
-                </button>
-              </div>
-            </div>
-          </li>
-          <!-- Cart Icon -->
-          <li class="nav-item dropdown">
-            <a
-              class="nav-link text-center"
-              href="#"
-              id="dropdownId"
-              data-bs-toggle="dropdown"
-              aria-haspopup="true"
-              aria-expanded="false"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+            </li>
+            <!-- Cart Icon -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link text-center"
+                href="#"
+                id="dropdownId"
+                data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
               >
-                <circle cx="9" cy="21" r="1"></circle>
-                <circle cx="20" cy="21" r="1"></circle>
-                <path
-                  d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
-                ></path>
-              </svg>
-            </a>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path
+                    d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                  ></path>
+                </svg>
+              </a>
 
-            <div
-              class="dropdown-menu end-0 text-center fw-bold shadow-sm p-3"
-              style="width: 300px !important"
-              aria-labelledby="dropdownId"
-            >
-              <p>Your cart is empty.</p>
-              <a class="text-decoration-none text-primary">Keep shopping</a>
-            </div>
-          </li>
-          <!-- login -->
-          <li class="nav-item mx-2">
-            <a class="nav-link nav-auth--login px-3" href="#">Log in</a>
-          </li>
-          <!-- SignUp -->
-          <li class="nav-item">
-            <a class="nav-link nav-auth--signup px-3" href="#">Sign up</a>
-          </li>
-          <!-- Lang -->
-          <li class="nav-item me-4 ms-2">
-            <a class="nav-link nav-auth--lang" href="#">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+              <div
+                class="dropdown-menu end-0 text-center fw-bold shadow-sm p-3"
+                style="width: 300px !important"
+                aria-labelledby="dropdownId"
               >
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <path
-                  d="M12 2a15.3 15.3 0 0 1 4 18 15.3 15.3 0 0 1-8 0 15.3 15.3 0 0 1 4-18z"
-                ></path>
-              </svg>
-            </a>
-          </li>
-        </ul>
+                <p>Your cart is empty.</p>
+                <a class="text-decoration-none text-primary">Keep shopping</a>
+              </div>
+            </li>
+            <!-- login -->
+            <li class="nav-item mx-2">
+              <a class="nav-link nav-auth--login px-3" href="#">Log in</a>
+            </li>
+            <!-- SignUp -->
+            <li class="nav-item">
+              <a class="nav-link nav-auth--signup px-3" href="#">Sign up</a>
+            </li>
+            <!-- Lang -->
+            <li class="nav-item me-4 ms-2">
+              <a class="nav-link nav-auth--lang" href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 18 15.3 15.3 0 0 1-8 0 15.3 15.3 0 0 1 4-18z"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
     </nav>
 
-    <script src="../js/main.js"></script>
+    <!-- Main Banner Swiper -->
+    <div class="container">
+      <div class="swiper banner container w-100 my-5">
+        <!-- Wrapper -->
+        <div class="swiper-wrapper banner-slides-container">
+          <!-- Slide 1 -->
+          <div
+            class="swiper-slide position-relative"
+            data-background="../assets/images/baner/pexels-rdne-7842759.webp"
+          >
+            <div
+              style="max-width: 440px"
+              class="bg-light shadow rounded my-box w-50 p-4"
+            >
+              <h2>Sale ends today</h2>
+              <p class="fs-6">
+                Start exploring new possibilities for your future. Learn from
+                just E£349.99 now.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="swiper-slide position-relative"
+            data-background="../assets/images/baner/pexels-skigh_tv-91087462-12111231.webp"
+          >
+            <div
+              style="max-width: 440px"
+              class="bg-light shadow rounded my-box w-50 p-4"
+            >
+              <h2>Master tomorrow's skills today</h2>
+              <p class="fs-6">
+                Power up your AI, career, and life skills with the most
+                up-to-date, expert-led learning.
+              </p>
+              <button class="btn btn-primary p-3 fw-bold">Try it free</button>
+              <button class="btn btn-outline-primary p-3 fw-bold">
+                Learn AI
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation buttons -->
+        <div class="swiper-button-next rounded-circle"></div>
+        <div class="swiper-button-prev rounded-circle"></div>
+      </div>
+    </div>
+    <!-- End Main Banner Swiper -->
+
+    <!-- Ready to reimagine your career? -->
+    <section class="container my-5 pb-5">
+      <h2>Ready to reimagine your career?</h2>
+      <p>
+        Get the skills and real-world experience employers want with Career
+        Accelerators.
+      </p>
+
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-4">
+          <a
+            href=""
+            class="card w-100 text-decoration-none"
+            style="width: 18rem"
+          >
+            <img
+              src="../assets/images/career-card-fswd.webp"
+              class="card-img-top"
+              alt="Full Stack Web Developer"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Full Stack Web Developer</h5>
+              <p class="card-text mt-4">
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >⭐4.7</span
+                >
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >457 ratings</span
+                >
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >87.8 total hours</span
+                >
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a
+            href=""
+            class="card w-100 text-decoration-none"
+            style="width: 18rem"
+          >
+            <img
+              src="../assets/images/5170404_d282_9.webp"
+              class="card-img-top"
+              alt="Digital Marketer"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Digital Marketer</h5>
+              <p class="card-text mt-4">
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >⭐4.7</span
+                >
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >457 ratings</span
+                >
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >87.8 total hours</span
+                >
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a
+            href=""
+            class="card w-100 text-decoration-none"
+            style="width: 18rem"
+          >
+            <img
+              src="../assets/images/career-card-data-scientist.webp"
+              class="card-img-top"
+              alt="Data Scientist"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Data Scientist</h5>
+              <p class="card-text mt-4">
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >⭐4.7</span
+                >
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >457 ratings</span
+                >
+                <span class="border fs-6 px-2 me-1 rounded text-muted"
+                  >87.8 total hours</span
+                >
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <button
+        class="btn btn-outline-primary mt-4 fw-bold w-100 w-md-fit-content"
+      >
+        All Career Accelerators
+      </button>
+    </section>
+
+    <!-- skills -->
+    <section class="skills">
+      <div class="container">
+        <h2>All the skills you need in one place</h2>
+        <p>
+          From critical skills to technical topics, Udemy supports your
+          professional development.
+        </p>
+
+        <ul class="nav fields">
+          <li class="nav-item" id="data-science">
+            <a class="nav-link py-3 active" href="#data-science"
+              >Data Science</a
+            >
+          </li>
+          <li class="nav-item" id="it-cerifications">
+            <a class="nav-link py-3" href="#it-cerifications"
+              >IT Certifications</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link py-3" href="#leadership">Leadership</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link py-3" href="#web-dev">Web Development</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link py-3" href="#communication">Communication</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link py-3" href="#business-analytics"
+              >Business Analytics & Intelligence</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="courses">
+        <div class="container py-5">
+          <div class="row cards g-3">
+            <!-- card1 -->
+            <div class="col-md-4 col-lg-3">
+              <a
+                href=""
+                class="card w-100 text-decoration-none"
+                style="width: 18rem"
+              >
+                <img
+                  src="../assets/images/5170404_d282_9.webp"
+                  class="card-img-top"
+                  alt="Full Stack Web Developer"
+                />
+                <div class="card-body">
+                  <h5 class="card-title text-truncate-2 fw-bold">
+                    The Complete A1 Guide: Learn ChatGPT, Generative A1 & More
+                  </h5>
+                  <p class="text-truncate-1">
+                    Julian Melanson, Benza Maman, Leap.
+                  </p>
+                  <p class="card-text">
+                    <span class="fs-6 text-muted">4.7⭐⭐⭐⭐⭐ (390,481)</span>
+                  </p>
+                  <p>EE349.99 <del>EE2,749.99</del></p>
+
+                  <button class="btn btn-sm fw-bold border-0 btn-info">
+                    Bestseller
+                  </button>
+                </div>
+              </a>
+            </div>
+            <!-- card2 -->
+            <div class="col-md-4 col-lg-3">
+              <a
+                href=""
+                class="card w-100 text-decoration-none"
+                style="width: 18rem"
+              >
+                <img
+                  src="../assets/images/5061666_b32b_6.webp"
+                  class="card-img-top"
+                  alt="Complete ChatGPT Course"
+                />
+                <div class="card-body">
+                  <h5 class="card-title text-truncate-2 fw-bold">
+                    ChatGPT: Complete ChatGPT Course For Work 2025...
+                  </h5>
+                  <p class="text-truncate-1">Steve Ballinger, MBA</p>
+                  <p class="card-text">
+                    <span class="fs-6 text-muted">4.5⭐⭐⭐⭐⭐ (118,950)</span>
+                  </p>
+                  <p>E£349.99 <del>E£1,059.99</del></p>
+                  <button class="btn btn-sm fw-bold border-0 btn-info">
+                    Bestseller
+                  </button>
+                </div>
+              </a>
+            </div>
+            <!-- card3 -->
+            <div class="col-md-4 col-lg-3">
+              <a
+                href=""
+                class="card w-100 text-decoration-none"
+                style="width: 18rem"
+              >
+                <img
+                  src="../assets/images/5291332_4a58_7.webp"
+                  class="card-img-top"
+                  alt="ChatGPT & Generative AI"
+                />
+                <div class="card-body">
+                  <h5 class="card-title text-truncate-2 fw-bold">
+                    ChatGPT & Generative AI - The Complete Guide
+                  </h5>
+                  <p class="text-truncate-1">Academind by Maximilian...</p>
+                  <p class="card-text">
+                    <span class="fs-6 text-muted">4.6⭐⭐⭐⭐⭐ (26,463)</span>
+                  </p>
+                  <p>E£359.99 <del>E£1,679.99</del></p>
+                  <button class="btn btn-sm fw-bold border-0 btn-info">
+                    Bestseller
+                  </button>
+                </div>
+              </a>
+            </div>
+            <!-- card4 -->
+            <div class="col-md-4 col-lg-3">
+              <a
+                href=""
+                class="card w-100 text-decoration-none"
+                style="width: 18rem"
+              >
+                <img
+                  src="../assets/images/5231088_b1e8_2.webp"
+                  class="card-img-top"
+                  alt="AI Marketing"
+                />
+                <div class="card-body">
+                  <h5 class="card-title text-truncate-2 fw-bold">
+                    ChatGPT, DeepSeek, Grok and 30+ More AI Marketing...
+                  </h5>
+                  <p class="text-truncate-1">
+                    Anton Voroniuk, Anton Voroniuk...
+                  </p>
+                  <p class="card-text">
+                    <span class="fs-6 text-muted">4.4⭐⭐⭐⭐⭐ (860)</span>
+                  </p>
+                  <p>E£349.99 <del>E£399.99</del></p>
+                  <button
+                    class="btn btn-sm btn-primary text-light border-0 fw-bold"
+                  >
+                    Premium
+                  </button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <button
+            class="btn btn-outline-primary mt-5 fw-bold w-100 w-md-fit-content"
+          >
+            Show all Data Science courses
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learners are viewing -->
+    <section class="container py-5">
+      <div class="p-5">
+        <h2 class="text-center text-secondary fs-5 mb-4">
+          Trusted by over 17,000 companies and millions of learners around the
+          world
+        </h2>
+        <div class="d-flex justify-content-between">
+          <img src="../assets/icons/volkswagen_logo.svg" alt="Volkswagen" />
+          <img src="../assets/icons/samsung_logo.svg" alt="Samsung" />
+          <img src="../assets/icons/cisco_logo.svg" alt="Cisco" />
+          <img src="../assets/icons/vimeo_logo_resized-2.svg" alt="Vimeo" />
+          <img
+            src="../assets/icons/procter_gamble_logo.svg"
+            alt="Procter & Gamble"
+          />
+          <img
+            src="../assets/icons/hewlett_packard_enterprise_logo.svg"
+            alt="HP Enterprise"
+          />
+          <img src="../assets/icons/citi_logo.svg" alt="Citi" />
+          <img src="../assets/icons/ericsson_logo.svg" alt="Ericsson" />
+        </div>
+      </div>
+
+      <section class="learners-viewing-section">
+        <h2 class="mb-4">Learners are viewing</h2>
+
+        <!-- Slider Container -->
+        <div class="learners-viewing-slider p-0">
+          <div class="swiper learners-viewing-swiper shadow-none border-0 rounded-0">
+            <div class="swiper-wrapper border-0 rounded-0">
+              <!-- Card 1 -->
+              <div class="swiper-slide">
+                <div class="col">
+                  <a href="#" class="card  border-0 rounded-0 shadow-sm w-100 text-decoration-none">
+                    <img
+                      src="../assets/images/5061666_b32b_6.webp"
+                      class="card-img-top"
+                      alt="Full Stack Web Developer"
+                    />
+                    <div class="card-body d-flex flex-column align-items-start">
+                      <h5 class="text-truncate-2 fw-bold">
+                        The Complete A1 Guide: Learn ChatGPT, Generative A1 &
+                        More
+                      </h5>
+                      <p class="fs-6 text-truncate-1 fs-5 m-0">
+                        Julian Melanson, Benza Maman, Leap.
+                      </p>
+                      <span class="fs-6 text-muted">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        (390,481)
+                      </span>
+                      <p class="price fs-6 m-2">E£349.99 <del>E£2,749.99</del></p>
+                      <button class="btn btn-sm fw-bold border-0 btn-info">
+                        Bestseller
+                      </button>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="swiper-slide">
+                <div class="col">
+                  <a href="#" class="card border-0 rounded-0 shadow-sm w-100 text-decoration-none">
+                    <img
+                      src="../assets/images/5170404_d282_9.webp"
+                      class="card-img-top"
+                      alt="Complete ChatGPT Course"
+                    />
+                    <div class="card-body d-flex flex-column align-items-start">
+                      <h5 class="text-truncate-2 fw-bold">
+                        ChatGPT: Complete ChatGPT Course For Work 2025...
+                      </h5>
+                      <p class="fs-6 text-truncate-1 fs-5 m-0">
+                        Steve Ballinger, MBA
+                      </p>
+                      <span class="fs-6 text-muted">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-half text-warning"></i>
+                        (118,950)
+                      </span>
+                      <p class="price fs-6">E£349.99 <del>E£1,059.99</del></p>
+                      <button class="btn btn-sm fw-bold border-0 btn-info">
+                        Bestseller
+                      </button>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="swiper-slide">
+                <div class="col">
+                  <a href="#" class="card border-0 rounded-0 shadow-sm w-100 text-decoration-none">
+                    <img
+                      src="../assets/images/5231088_b1e8_2.webp"
+                      class="card-img-top"
+                      alt="ChatGPT & Generative AI"
+                    />
+                    <div class="card-body d-flex flex-column align-items-start">
+                      <h5 class="text-truncate-2 fw-bold">
+                        ChatGPT & Generative AI - The Complete Guide
+                      </h5>
+                      <p class="fs-6 text-truncate-1 fs-5 m-0">
+                        Academind by Maximilian...
+                      </p>
+                      <span class="fs-6 text-muted">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        (26,463)
+                      </span>
+                      <p class="price fs-6">E£359.99 <del>E£1,679.99</del></p>
+                      <button class="btn btn-sm fw-bold border-0 btn-info">
+                        Bestseller
+                      </button>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="swiper-slide">
+                <div class="col">
+                  <a href="#" class="card border-0 rounded-0 shadow-sm w-100 text-decoration-none">
+                    <img
+                      src="../assets/images/5291332_4a58_7.webp"
+                      class="card-img-top"
+                      alt="AI Marketing"
+                    />
+                    <div class="card-body d-flex flex-column align-items-start">
+                      <h5 class="text-truncate-2 fw-bold">
+                        ChatGPT, DeepSeek, Grok and 30+ More AI Marketing...
+                      </h5>
+                      <p class="fs-6 text-truncate-1 fs-5 m-0">
+                        Anton Voroniuk, Anton Voroniuk...
+                      </p>
+                      <span class="fs-6 text-muted">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star text-warning"></i>
+                        (860)
+                      </span>
+                      <p class="price fs-6">E£349.99 <del>E£399.99</del></p>
+                      <button
+                        class="btn btn-sm btn-primary text-light border-0 fw-bold"
+                      >
+                        Premium
+                      </button>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 5 -->
+              <div class="swiper-slide">
+                <div class="col">
+                  <a href="#" class="card border-0 rounded-0 shadow-sm w-100 text-decoration-none">
+                    <img
+                      src="../assets/images/5291332_4a58_7.webp"
+                      class="card-img-top"
+                      alt="AI Programming"
+                    />
+                    <div class="card-body d-flex flex-column align-items-start">
+                      <h5 class="text-truncate-2 fw-bold">
+                        Advanced AI Programming with Python
+                      </h5>
+                      <p class="fs-6 text-truncate-1 fs-5 m-0">
+                        John Smith, AI University
+                      </p>
+                      <span class="fs-6 text-muted">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-half text-warning"></i>
+                        (15,321)
+                      </span>
+                      <p class="price fs-6">E£449.99 <del>E£2,199.99</del></p>
+                      <button class="btn btn-sm fw-bold border-0 btn-info">
+                        Bestseller
+                      </button>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation buttons -->
+          <div class="swiper-button-next learners-viewing-next"></div>
+          <div class="swiper-button-prev learners-viewing-prev"></div>
+        </div>
+      </section>
+    </section>
+    <div class="my-5">.</div>
+
+    <!-- footer -->
+    <footer class="footer-custom pt-5">
+      <div class="container">
+        <div class="footer-top-banner pb-4 mb-4">
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-3 mb-md-0">
+              <h5 class="mb-0">
+                Top companies choose
+                <a href="#" class="text-white">Udemy Business</a> to build
+                in-demand career skills.
+              </h5>
+            </div>
+            <div
+              class="col-md-6 d-flex justify-content-center justify-content-md-end align-items-center company-logos"
+            >
+              <img
+                src="https://s.udemycdn.com/partner-logos/v4/nasdaq-light.svg"
+                alt="Nasdaq"
+              />
+              <img
+                src="https://s.udemycdn.com/partner-logos/v4/netapp-light.svg"
+                alt="NetApp"
+              />
+              <img
+                src="https://s.udemycdn.com/partner-logos/v4/eventbrite-light.svg"
+                alt="Eventbrite"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div class="row">
+            <div class="col-6 col-md-3">
+              <h6>In-Demand Careers</h6>
+              <ul>
+                <li><a href="#">Data Scientist</a></li>
+                <li><a href="#">Full Stack Web Developer</a></li>
+                <li><a href="#">Cloud Engineer</a></li>
+                <li><a href="#">Project Manager</a></li>
+                <li><a href="#">Game Developer</a></li>
+                <li><a href="#">All Career Accelerators</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3">
+              <h6>Web Development</h6>
+              <ul>
+                <li><a href="#">Web Development</a></li>
+                <li><a href="#">JavaScript</a></li>
+                <li><a href="#">React JS</a></li>
+                <li><a href="#">Angular</a></li>
+                <li><a href="#">Java</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+              <h6>IT Certifications</h6>
+              <ul>
+                <li><a href="#">Amazon AWS</a></li>
+                <li><a href="#">AWS Certified Cloud Practitioner</a></li>
+                <li><a href="#">AZ-900: Microsoft Azure Fundamentals</a></li>
+                <li>
+                  <a href="#">AWS Certified Solutions Architect - Associate</a>
+                </li>
+                <li><a href="#">Kubernetes</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+              <h6>Leadership</h6>
+              <ul>
+                <li><a href="#">Leadership</a></li>
+                <li><a href="#">Management Skills</a></li>
+                <li><a href="#">Project Management</a></li>
+                <li><a href="#">Personal Productivity</a></li>
+                <li><a href="#">Emotional Intelligence</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row mt-md-3">
+            <div class="col-6 col-md-3">
+              <h6>Certifications by Skill</h6>
+              <ul>
+                <li><a href="#">Cybersecurity Certification</a></li>
+                <li><a href="#">Project Management Certification</a></li>
+                <li><a href="#">Cloud Certification</a></li>
+                <li><a href="#">Data Analytics Certification</a></li>
+                <li><a href="#">HR Management Certification</a></li>
+                <li><a href="#">See all Certifications</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3">
+              <h6>Data Science</h6>
+              <ul>
+                <li><a href="#">Data Science</a></li>
+                <li><a href="#">Python</a></li>
+                <li><a href="#">Machine Learning</a></li>
+                <li><a href="#">ChatGPT</a></li>
+                <li><a href="#">Deep Learning</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+              <h6>Communication</h6>
+              <ul>
+                <li><a href="#">Communication Skills</a></li>
+                <li><a href="#">Presentation Skills</a></li>
+                <li><a href="#">Public Speaking</a></li>
+                <li><a href="#">Writing</a></li>
+                <li><a href="#">PowerPoint</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+              <h6>Business Analytics & Intelligence</h6>
+              <ul>
+                <li><a href="#">Microsoft Excel</a></li>
+                <li><a href="#">SQL</a></li>
+                <li><a href="#">Microsoft Power BI</a></li>
+                <li><a href="#">Data Analysis</a></li>
+                <li><a href="#">Business Analysis</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <hr class="d-none d-md-block my-4" />
+          <div class="row">
+            <div class="col-6 col-md-3">
+              <h6>About</h6>
+              <ul>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Investors</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3">
+              <h6>Discover Udemy</h6>
+              <ul>
+                <li><a href="#">Get the app</a></li>
+                <li><a href="#">Teach on Udemy</a></li>
+                <li><a href="#">Plans and Pricing</a></li>
+                <li><a href="#">Affiliate</a></li>
+                <li><a href="#">Help and Support</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+              <h6>Udemy for Business</h6>
+              <ul>
+                <li><a href="#">Udemy Business</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+              <h6>Legal & Accessibility</h6>
+              <ul>
+                <li><a href="#">Accessibility statement</a></li>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#">Terms</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <hr class="my-4" />
+
+        <div class="footer-bottom pb-4">
+          <div
+            class="d-flex flex-column flex-md-row justify-content-between align-items-center"
+          >
+            <div class="d-flex align-items-center mb-3 mb-md-0">
+              <img
+                src="https://www.udemy.com/staticx/udemy/images/v7/logo-udemy-inverted.svg"
+                alt="Udemy Logo"
+                class="udemy-logo"
+              />
+              <span class="ms-3 text-muted">© 2025 Udemy, Inc.</span>
+            </div>
+            <div class="d-flex align-items-center">
+              <a href="#" class="text-white text-decoration-none me-3"
+                >Cookie settings</a
+              >
+              <button class="btn btn-lang d-flex align-items-center">
+                <i class="bi bi-globe me-2"></i>
+                <span>English</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Bootstrap JS -->
     <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="./index.js"></script>
   </body>
 </html>
