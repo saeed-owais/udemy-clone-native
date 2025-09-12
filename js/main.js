@@ -13,9 +13,3 @@
 //   loadComponent("../shared/navbar.html", navbar);
 // });
 
-function showMenu() {
-    let count = 0;
-    console.log("Menu");
-
-  const mainExportMenu = document.getElementById("mainExportMenu");
-}
