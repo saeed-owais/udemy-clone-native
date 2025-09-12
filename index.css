@@ -14,17 +14,22 @@ body {
   color: var(--text-dark);
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
-
+.border-primary{
+  border-color: var(--primary) !important;
+}
 /* bootstrap override*/
 .text-primary {
   color: var(--primary) !important;
 }
+.bg-light{background-color: var(--bg-light) !important;}
 
 .bg-info,
 .btn-info {
   background-color: var(--bg-info) !important;
 }
-
+.bg-secondary{
+  background-color: var(--bg-secondary) !important;
+}
 .bg-primary,
 .btn-primary {
   background-color: var(--bg-primary) !important;
@@ -387,6 +392,22 @@ body {
   }
 }
 
+
+/* Goals */
+.goals .active{
+  position: relative;
+}
+.goals .active::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 100%;
+  width: 10px;
+  background-color: var(--bg-primary);
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+/* End Goals */
 /* التذييل */
 .footer-custom {
   background-color: #1c1d1f;
