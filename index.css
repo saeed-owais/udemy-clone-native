@@ -2,6 +2,7 @@
   --bg-light: #fff;
   --text-dark: #1c1d1f;
   --primary: #6d28d2;
+  --brd-color:#a435f0;
   --bg-info: #c3eaec;
   --bg-primary: #6d28d2;
   --surface: #f0ecf9;
@@ -16,6 +17,9 @@ body {
 }
 .border-primary{
   border-color: var(--primary) !important;
+}
+.border-primary-active{
+  background-color: #a435f0;
 }
 /* bootstrap override*/
 .text-primary {
@@ -408,6 +412,20 @@ body {
   border-bottom-left-radius: 5px;
 }
 /* End Goals */
+
+/* Plans */
+
+
+.custom-brd-top-primary{
+  border-top: solid 8px var(--primary) !important;
+}
+.custom-brd-top-primary-active{
+  border-top: solid 8px var(--brd-color) !important;
+}
+/* End Plans */
+
+
+
 /* التذييل */
 .footer-custom {
   background-color: #1c1d1f;
